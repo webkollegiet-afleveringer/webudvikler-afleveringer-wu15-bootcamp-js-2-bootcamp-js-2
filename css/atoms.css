@@ -10,10 +10,6 @@ h1, h2, h3, h4, h5, h6 {
 	padding: 0 2em;
 }
 
-.primaryNavigation__navigationItem:first-of-type {
-	padding-left: 0;
-}
-
 .primaryNavigation__navigationItem:last-of-type {
 	padding-right: 0;
 }
@@ -22,6 +18,7 @@ h1, h2, h3, h4, h5, h6 {
 	width: 100%;
 	height: auto;
 }
+
 .article__img--big figcaption {
 	border-bottom: 1px solid lightgrey;
 	padding-bottom: .5em;
@@ -39,8 +36,4 @@ h1, h2, h3, h4, h5, h6 {
 
 .siteBrand:hover {
 	text-decoration: underline;
-}
-
-i[class^="icon-"] {
-	font-size: 200%;
 }
